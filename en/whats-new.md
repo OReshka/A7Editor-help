@@ -6,6 +6,14 @@ shows the section of its new version once, in the "What's new" window.
 > "Settings → General → What's new after updates". The same switch
 > turns it back on.
 
+## 1.7.2
+
+- **Two new themes.** Fathom is dark: deep petrol with a copper accent. Vellum
+  is light: milky paper and ink blue. Pick a theme in "Settings → Theme", which
+  now checks the current one, on the "Settings → Settings… → Appearance" tab, or
+  in the command palette (`Ctrl+K`). Code highlighting in the editor follows the
+  chosen theme.
+
 ## 1.7.1
 
 - **A clear message when a token is missing.** If repositories moved to another

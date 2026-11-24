@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "2026-10-31.34",
+  "contentVersion": "2026-11-24.35",
   "sections": [
     {
       "id": "getting-started",
@@ -293,7 +293,7 @@
           "id": "themes",
           "title": "Темы и оформление",
           "file": "themes.md",
-          "summary": "Тёмная, тёплая и классическая темы, шрифты.",
+          "summary": "Пять тем оформления: тёмные и светлые; шрифты.",
           "seeAlso": ["settings-window"]
         },
         {
