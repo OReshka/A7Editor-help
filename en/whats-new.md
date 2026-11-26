@@ -13,6 +13,17 @@ shows the section of its new version once, in the "What's new" window.
   now checks the current one, on the "Settings → Settings… → Appearance" tab, or
   in the command palette (`Ctrl+K`). Code highlighting in the editor follows the
   chosen theme.
+- **Instant blame.** The line with the caret shows, in grey at its end, who
+  changed it last, when and in which commit. The note appears as soon as the
+  caret reaches the line and hides while you type. Hover it for details, click
+  it for a commit card with the full message and a "Show changes" button. The author also
+  shows on the right of the status bar. Turn it off in the "View" menu or in
+  "Settings → Settings… → Editor".
+- **Blame whole file.** A column with the author of every line beside the line
+  numbers, for when you need the whole file. Toggle it for the current file in
+  "View → Blame Whole File".
+- **Deleting lines no longer lags.** Delete at the end of a long line used to
+  stall noticeably, especially with the file open in two panes.
 
 ## 1.7.1
 
