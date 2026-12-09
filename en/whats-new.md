@@ -6,6 +6,21 @@ shows the section of its new version once, in the "What's new" window.
 > "Settings → General → What's new after updates". The same switch
 > turns it back on.
 
+## 1.7.3
+
+The bundled packet checker `a7dbojs` is updated to 1.9.0.
+
+- **Rename a class with one command.** `a7dbojs rename-class --in . --old-name Group --new-name Item`
+  renames the class's file pair and every reference to it in the packet, keeping the class and
+  member ids. Either every file is written or none.
+- **Renaming a type in the editor** no longer confuses descendants: their `.dbo` used to keep
+  the old base, and the next check took the rename for a change of base.
+- **`.dbo` gets more on save.** It records the base class (`extra.baseClass`), and the source
+  file name (`sourceFile`) always follows the `.js`. The first save of a packet whose `.dbo` were
+  written by an older version shows these edits as changes; that is expected.
+- **Stricter checks.** Server reserved words are refused as names; a `.dbo` broken by a manual
+  git merge is not read until fixed; changing `extends` checks the descendants.
+
 ## 1.7.2
 
 - **Two new themes.** Fathom is dark: deep petrol with a copper accent. Vellum
